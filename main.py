@@ -1,11 +1,12 @@
 import requests
 import time
 import asyncio
+import os
 from telegram import Bot
 
 # ===== PUT YOUR KEYS HERE =====
-TELEGRAM_TOKEN = "PASTE_YOUR_BOTFATHER_TOKEN_HERE"
-CHAT_ID = "PASTE_YOUR_CHAT_ID_HERE"
+TELEGRAM_TOKEN = os.getenv("TELEGRAM")
+CHAT_ID = os.getenv("CHAT_ID")
 # ==============================
 
 bot = Bot(token=TELEGRAM_TOKEN)
