@@ -5,7 +5,7 @@ import os
 from telegram import Bot
 
 # ===== PUT YOUR KEYS HERE =====
-TELEGRAM_TOKEN = os.getenv("TELEGRAM")
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
 CHAT_ID = os.getenv("CHAT_ID")
 # ==============================
 
